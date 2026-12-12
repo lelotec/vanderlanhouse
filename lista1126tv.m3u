@@ -302,6 +302,24 @@ https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0ktlcZV.png" group-title="Pluto | MISTÉRIOS E SOBRENATURAL",Pluto TV Aliens
 https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8
 
+########################################################### Rádios
+#EXTINF:-1  tvg-logo="https://i.imgur.com/zIZlgsn.png" group-title="RÁDIO",Anos 80 retrô
+https://hls.hunter.fm/80s/64.m3u8?shtl=OR99PlKze7mgR_U1AF_NVQZ0.dLFtA%2FSwg6Gi%2Fh77nRQTbBFiELSZm%2BOueXvqQcHVqGs
+
+#EXTINF:-1  tvg-logo="https://i.imgur.com/uq88JPV.png" group-title="RÁDIO",Pop
+https://hls.hunter.fm/pop/64.m3u8?shtl=OR99PlKze7mgR_U1AF_NVQZ0.dLFtA%2FSwg6Gi%2Fh77nRQTbBFiELSZm%2BOueXvqQcHVqGs
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/63hgt4q.png" group-title="Pluto | MISTÉRIOS E SOBRENATURAL",Caçadores de Ovnis
 https://jmp2.uk/plu-656e2a10954b020008ed167c.m3u8
+
+#EXTINF:-1  tvg-logo="https://i.imgur.com/D2pbbPX.png" group-title="RÁDIO",Pop 2
+https://hls.hunter.fm/pop2k/64.m3u8?shtl=OR99PlKze7mgR_U1AF_NVQZ0.dLFtA%2FSwg6Gi%2Fh77nRQTbBFiELSZm%2BOueXvqQcHVqGs
+
+#EXTINF:-1 tvg-logo="https://imgur.com/Ns3uV8S.png" group-title="RÁDIO",Energia 97
+https://streaming.inweb.com.br/energia
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gFE3Qih.png" group-title="RÁDIO",Antena 1
+https://antenaone.crossradio.com.br/stream/1
+
+
 
